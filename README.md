@@ -15,9 +15,16 @@ The config file is generated as `BepInEx/config/DarkSpider90.RemainingValueTrack
 - `Message Text`: text shown by the reveal message.
 - `Debug Logs`: writes progress details to the BepInEx log.
 
-## Install
+## Installation
 
-Build the project and place `RemainingValueTracker.dll` in:
+### Mod Manager
+
+Install with a Thunderstore-compatible mod manager.
+
+### Manual
+
+1. Install BepInEx.
+2. Place `RemainingValueTracker.dll` into:
 
 `BepInEx/plugins/RemainingValueTracker/`
 
